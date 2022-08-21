@@ -93,5 +93,7 @@ Em relação à segurança, o software pretende garantir o máximo de segurança
 * Máxima segurança para os dados dos clientes;
 * Traduções dos Gibis e quadrinhos em diversos idiomas.
 
+# CANVAS
+
 ![MARKETING PESSOAL](https://user-images.githubusercontent.com/99188779/185770785-ee214380-0a33-46e6-b797-22104b8617ce.png)
 
